@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="gerenciador.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Gerenciador de Tarefas</h1>
+      <a href="produtos.html">Produtos</a>
+    </header>
+    <section>
+      <h2>Nova tarefa</h2>
+      <form id="cadastro" data-recurso="tasks">
+        <div class="campos">
+          <label>Descrição <input name="descricao" placeholder="Digite a descrição da tarefa" required></label>
+          <label>Início do intervalo <input name="inicio" type="number" min="0" value="1" required></label>
+          <label>Fim do intervalo <input name="fim" type="number" min="0" value="1000" required></label>
+        </div>
+        <button>Cadastrar tarefa</button>
+      </form>
+    </section>
+    <section>
+      <h2>Tarefas cadastradas</h2>
+      <div id="lista"></div>
+      <button id="atualizar" class="secundario">Atualizar lista</button>
+    </section>
+    <p id="mensagem" role="status"></p>
+  </main>
+  <dialog aria-labelledby="titulo-edicao">
+    <h2 id="titulo-edicao">Editar tarefa</h2>
+    <form id="edicao">
+      <div class="acoes">
+        <button>Salvar alterações</button>
+        <button type="button" id="cancelar" class="cancelar">Cancelar</button>
+      </div>
+      <p role="alert"></p>
+    </form>
+  </dialog>
+</body>
+</html>

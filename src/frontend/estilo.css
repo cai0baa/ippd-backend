@@ -1,0 +1,76 @@
+/* Referência visual: github.com/neonzada/NestJS-ippd */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #222;
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 10px;
+}
+header, .acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header { justify-content: space-between; flex-wrap: wrap; }
+h1, article h3 { margin-top: 0; }
+h1 { margin-bottom: 0; }
+header a { color: #1d4ed8; }
+section { margin-top: 30px; }
+form, .campos, label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+input:focus { outline: 2px solid #2563eb; outline-offset: -1px; }
+button {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font: 600 14px Arial, sans-serif;
+}
+button:hover:enabled { filter: brightness(.92); }
+button:disabled { cursor: default; opacity: .65; }
+.secundario { background: #64748b; }
+.processando { background: #f59e0b; color: #242018; }
+.concluida { background: #15803d; }
+.excluir { background: #dc2626; }
+.cancelar { background: #e5e7eb; color: #333; }
+article {
+  margin-top: 12px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+article button { margin-right: 8px; }
+#mensagem { margin-top: 20px; }
+dialog {
+  width: min(450px, calc(100% - 30px));
+  padding: 25px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #0005;
+}
+dialog::backdrop { background: rgb(0 0 0 / .65); }
+dialog h2 { margin: 0 0 20px; text-align: center; }
+dialog label { font-weight: bold; }
+dialog input { font-size: 15px; }
+.acoes button { flex: 1; padding: 12px 8px; }
+[role="alert"]:empty { display: none; }

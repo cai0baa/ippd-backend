@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerenciador de Produtos</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="gerenciador.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Gerenciador de Produtos</h1>
+      <a href="./">Tarefas</a>
+    </header>
+    <section>
+      <h2>Novo produto</h2>
+      <form id="cadastro" data-recurso="produtos">
+        <div class="campos">
+          <label>Nome <input name="nome" placeholder="Digite o nome do produto" required></label>
+          <label>Preço (R$) <input name="preco" type="number" min="0" step="0.01" required></label>
+          <label>Estoque <input name="estoque" type="number" min="0" value="0" required></label>
+        </div>
+        <button>Cadastrar produto</button>
+      </form>
+    </section>
+    <section>
+      <h2>Produtos cadastrados</h2>
+      <div id="lista"></div>
+      <button id="atualizar" class="secundario">Atualizar lista</button>
+    </section>
+    <p id="mensagem" role="status"></p>
+  </main>
+  <dialog aria-labelledby="titulo-edicao">
+    <h2 id="titulo-edicao">Editar produto</h2>
+    <form id="edicao">
+      <div class="acoes">
+        <button>Salvar alterações</button>
+        <button type="button" id="cancelar" class="cancelar">Cancelar</button>
+      </div>
+      <p role="alert"></p>
+    </form>
+  </dialog>
+</body>
+</html>
